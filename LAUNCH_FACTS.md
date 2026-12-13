@@ -13,4 +13,6 @@
   - Root cause of frozen miss: real Earth's `820 nm` H₂O band depresses `Filter L` (`828.4 nm`) by `-12.4%` to `-17.0%`, and the `898.8 nm` H₂O wing inflates `chi2_red_bio` to `16–36`.
 - **Tests:** `6 / 6` pytest passing (`tests/test_pipeline.py`).
 - **Figure:** `figures/fig1_messenger_vre.png`.
+- **GitHub:** `https://github.com/rpinho/messenger-mdis-earth-biosignature-2026`
+- **Zenodo DOI:** `10.5281/zenodo.25167507` (Concept DOI: `10.5281/zenodo.25167506`)
 - **Status:** **`VERDICT: ACCEPT`** (Round 1 blind `CLEAN_ROOM` referee, audited commit `a281735`); honest negative-for-frozen-gate / strong-physical-diagnostic result with zero goalpost-moving.

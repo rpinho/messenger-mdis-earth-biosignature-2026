@@ -1,5 +1,7 @@
 # Blind 11-Filter MESSENGER MDIS WAC Vegetation Red-Edge & Biosignature Benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25167507.svg)](https://doi.org/10.5281/zenodo.25167507)
+
 An independent, strictly pre-registered, blind 11-filter biosignature benchmark on **231 real NASA PDS MESSENGER MDIS WAC calibrated `I/F` files** (`MSGRMDS_2001/CDR`, `833.2 MB`, SHA-256 verified) spanning **21 complete 11-filter planetary flyby stacks** across **Earth (`6` stacks, 2005)**, **Venus (`6` stacks, 2007)**, **Mercury (`6` stacks, 2008)**, and the **Moon (`3` stacks, 2005)**.
 
 ![MESSENGER MDIS WAC Biosignature Benchmark](figures/fig1_messenger_vre.png)
@@ -49,6 +51,16 @@ python3 src/download_pds.py      # Downloads 231 NASA PDS files (~833 MB) & veri
 python3 src/controls.py          # Runs 5,006 blind synthetic control trials
 python3 src/run_unblinded.py     # Scores all 21 real stacks & regenerates fig1_messenger_vre.png
 ```
+
+---
+
+## Citation
+
+If you use this code, protocol, or results, please cite:
+
+> Pinho, R. (2026). *Blind 11-Filter MESSENGER MDIS WAC Vegetation Red-Edge & Atmospheric H2O Biosignature Benchmark on NASA PDS Earth, Venus, Mercury, and Moon Flyby Stacks* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25167507 (Concept DOI: `10.5281/zenodo.25167506`).
+
+See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
 ---
 
