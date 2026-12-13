@@ -1,0 +1,10 @@
+[project]
+name = "messenger-mdis-earth-biosignature-2026"
+version = "1.0.0"
+description = "Blind 11-filter MESSENGER MDIS WAC vegetation red-edge and atmospheric H2O biosignature benchmark on NASA PDS Earth, Venus, Mercury, and Moon flyby stacks"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "matplotlib", "requests"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

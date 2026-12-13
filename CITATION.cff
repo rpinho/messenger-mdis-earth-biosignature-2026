@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+title: "Blind 11-Filter MESSENGER MDIS WAC Vegetation Red-Edge & Atmospheric H2O Biosignature Benchmark on NASA PDS Earth, Venus, Mercury, and Moon Flyby Stacks"
+message: "If you use this code, protocol, or analysis, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/messenger-mdis-earth-biosignature-2026"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  An independent, strictly pre-registered, blind 11-filter vegetation red-edge
+  (VRE) and atmospheric H2O biosignature benchmark applied to 231 real NASA PDS
+  MESSENGER MDIS WAC calibrated I/F files (MSGRMDS_2001/CDR, 833.2 MB, SHA-256
+  verified) spanning 21 complete 11-filter planetary flyby stacks across Earth
+  (6 stacks, 2005), Venus (6 stacks, 2007), Mercury (6 stacks, 2008), and the
+  Moon (3 stacks, 2005), calibrated on 5,006 pre-unblinding synthetic control
+  trials (3,000 nulls + 2,006 planted injections). Across all 3 independent
+  models (Model A IUT, Model B Bayesian spectral-mixing IUT, Model C permutation
+  matched filter) and all 3 calibration floors (1.0%, 1.5%, 2.5%), real abiotic
+  false positives are 0/15 (0.00% across Venus, Mercury, and Moon). All 4/4
+  full-disk Earth stacks exhibit a +12.5% to +17.7% 698.8->748.7 nm VRE step,
+  +32 sigma to +52 sigma 947 nm H2O absorption, and strong raw Bayesian IUT
+  evidence (T_B = +17.84 to +34.66 vs -4.80 to -1.80 on all 15 abiotic stacks),
+  while strictly frozen 2-of-3 consensus missed 0/6 Earth stacks because real
+  Earth's 820 nm H2O vapor band depresses Filter L (828.4 nm) by -12.4% to
+  -17.0% and the 898.8 nm H2O wing inflates chi2_red_bio above the frozen 8.0
+  gate. Audited to VERDICT: ACCEPT in Round 1 by an independent blind CLEAN_ROOM
+  referee. Directed by Ricardo Pinho; pipeline implementation, statistical
+  analysis, and independent blind CLEAN_ROOM refereeing were performed with AI
+  assistance; all numbers are reproduced bit-for-bit from public NASA PDS data
+  and locked by 6 pytest regression tests. Not externally peer-reviewed.
+keywords:
+  - exoplanets
+  - biosignatures
+  - vegetation red edge
+  - MESSENGER
+  - MDIS WAC
+  - NASA PDS
+  - Earth as an exoplanet
+  - water vapor
+  - narrowband photometry
+  - open science
